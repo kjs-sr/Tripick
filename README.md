@@ -8,3 +8,8 @@
     - https://www.kaggle.com/datasets/ggtejas/tmdb-imdb-merged-movies-dataset
   - 스포티파이 트랙 데이터 셋 (Spotify Tracks Dataset)
     - https://www.kaggle.com/datasets/yashdev01/spotify-tracks-dataset
+
+<hr>
+
+### 학술대회 논문 발표
+- https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931754
